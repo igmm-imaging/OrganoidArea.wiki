@@ -1,4 +1,4 @@
-**Use-Case:** The script was written to quantify areas of organoids from images acquired on EVOS system. The images are, however, 'screen captures' with scale bars overlayed on them. So whilst the images are not calibrated, we can use the information from the overlayed scale bar to calibrate it in the macro.
+**Use-Case:** This ImageJ (Fiji) macro was written to quantify areas of organoids from images acquired on EVOS system. The images are, however, 'screen captures' with scale bars overlayed on them. So whilst the images are not calibrated, we can use the information from the overlayed scale bar to calibrate it in the macro.
 
 **Input:** The macro expects a single-channel greyscale image 
 
