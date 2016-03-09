@@ -19,5 +19,9 @@ The 'Analyse Particles' functionality is then used to detect objects (organoids)
 Now organoids of these dimensions are added to the ROI manager. The next step is for the user to select the organoid of interest. This is relevant to this problem because not all detected organoids are shown in full in the image, so the user needs to define which organoid they would like to analyse.
 
 `waitForUser("In ROI manager, select organoid of interest");`
+
+The macro then sets the measurements of interest to be area, perimeter
 `run("Set Measurements...", "area perimeter limit redirect=None decimal=3");`
 `run("Measure");`
+
+**Output:** The user is given with the image name and the corresponding organoid size in the Log window.
